@@ -1,0 +1,17 @@
+@import './tokens/tokens.css';
+
+:root {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-2);
+  color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background-primary);
+  color: var(--content-primary);
+}

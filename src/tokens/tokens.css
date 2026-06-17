@@ -1,0 +1,283 @@
+/* =============================================================================
+   Racional Design System — CSS Custom Properties
+   Primitive tokens on :root (always available)
+   Semantic tokens: light = :root default, dark = [data-theme="dark"]
+   ============================================================================= */
+
+/* ---------------------------------------------------------------------------
+   Primitives: Spacing
+   --------------------------------------------------------------------------- */
+:root {
+  --space-000: 0rem;
+  --space-004: 0.25rem;
+  --space-008: 0.5rem;
+  --space-012: 0.75rem;
+  --space-016: 1rem;
+  --space-024: 1.5rem;
+  --space-032: 2rem;
+  --space-040: 2.5rem;
+  --space-048: 3rem;
+  --space-056: 3.5rem;
+  --space-064: 4rem;
+  --space-072: 4.5rem;
+  --space-080: 5rem;
+  --space-088: 5.5rem;
+  --space-096: 6rem;
+  --space-104: 6.5rem;
+  --space-112: 7rem;
+  --space-120: 7.5rem;
+  --space-128: 8rem;
+}
+
+/* ---------------------------------------------------------------------------
+   Primitives: Typography
+   --------------------------------------------------------------------------- */
+:root {
+  --font-family-base: "Google Sans Flex", sans-serif;
+
+  --font-size-0:  0.75rem;
+  --font-size-1:  0.875rem;
+  --font-size-2:  1rem;
+  --font-size-3:  1.125rem;
+  --font-size-4:  1.25rem;
+  --font-size-5:  1.5rem;
+  --font-size-6:  1.75rem;
+  --font-size-7:  2rem;
+  --font-size-8:  2.25rem;
+  --font-size-9:  2.5rem;
+  --font-size-10: 2.75rem;
+  --font-size-11: 3.25rem;
+  --font-size-12: 6rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium:  500;
+  --font-weight-bold:    700;
+
+  --line-height-0:  1rem;
+  --line-height-1:  1.25rem;
+  --line-height-2:  1.5rem;
+  --line-height-3:  1.75rem;
+  --line-height-4:  2rem;
+  --line-height-5:  2.25rem;
+  --line-height-6:  2.5rem;
+  --line-height-7:  2.75rem;
+  --line-height-8:  3.25rem;
+  --line-height-9:  4rem;
+  --line-height-10: 7rem;
+}
+
+/* ---------------------------------------------------------------------------
+   Primitives: Border Radius
+   --------------------------------------------------------------------------- */
+:root {
+  --border-radius-0:    0rem;
+  --border-radius-008:  0.5rem;
+  --border-radius-012:  0.75rem;
+  --border-radius-016:  1rem;
+  --border-radius-024:  1.5rem;
+  --border-radius-32:   2rem;
+  --border-radius-full: 9999px;
+}
+
+/* ---------------------------------------------------------------------------
+   Semantic: Light mode (default)
+   --------------------------------------------------------------------------- */
+:root {
+  /* Background */
+  --background-primary:          #FFFFFF;
+  --background-secondary:        #F4F6F7;
+  --background-tertiary:         #E2E7EB;
+  --background-disabled:         #F4F6F7;
+  --background-inversePrimary:   #000000;
+  --background-inverseSecondary: #181A1C;
+  --background-inverseDisabled:  #181A1C;
+  --background-stocks:           #691FFF;
+  --background-stocksLight:      #F4F2FF;
+  --background-money:            #FE74F4;
+  --background-moneyLight:       #FFF4FF;
+  --background-brand:            #D1FCF2;
+  --background-brandDark:        #03302E;
+  --background-negative:         #FEF2F2;
+  --background-positive:         #EBFEF4;
+  --background-warning:          #FFFBEB;
+  --background-neutral:          #F4F6F7;
+  --background-overlay:          rgba(0, 0, 0, 0.60);
+  --background-hover:            #E2E7EB;
+  --background-pressed:          #C9D2D8;
+  --background-selected:         #F4F2FF;
+  --background-focus:            #EBE7FF;
+  --background-info:             #FFF4FF;
+  --background-skeletons:        #E2E7EB;
+
+  /* Content */
+  --content-primary:          #000000;
+  --content-secondary:        #4E5D6C;
+  --content-tertiary:         #5A6E80;
+  --content-placeholder:      #768B9A;
+  --content-inversePrimary:   #FFFFFF;
+  --content-inverseSecondary: #A3B2BD;
+  --content-stocks:           #691FFF;
+  --content-money:            #B417A1;
+  --content-brand:            #0E776D;
+  --content-disabled:         #A3B2BD;
+  --content-inverseDisabled:  #434E5B;
+  --content-negative:         #B91C1C;
+  --content-positive:         #007C52;
+  --content-warning:          #B0520D;
+  --content-link:             #3C444E;
+  --content-linkHover:        #363C43;
+  --content-info:             #6116EB;
+
+  /* Border */
+  --border-primary:     #E2E7EB;
+  --border-secondary:   #C9D2D8;
+  --border-tertiary:    #F4F6F7;
+  --border-strong:      #A3B2BD;
+  --border-hover:       #C9D2D8;
+  --border-focus:       #181A1C;
+  --border-selected:    #0E776D;
+  --border-brandMoney:  #FE74F4;
+  --border-brandStocks: #691FFF;
+  --border-error:       #D32222;
+  --border-positive:    #00A86B;
+  --border-warning:     #EF9A11;
+  --border-info:        #9C80FF;
+  --border-inverse:     #FFFFFF;
+  --border-disabled:    #E2E7EB;
+}
+
+/* ---------------------------------------------------------------------------
+   Semantic: Dark mode
+   --------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  /* Background */
+  --background-primary:          #000000;
+  --background-secondary:        #181A1C;
+  --background-tertiary:         #363C43;
+  --background-disabled:         #181A1C;
+  --background-inversePrimary:   #FFFFFF;
+  --background-inverseSecondary: #F4F6F7;
+  --background-inverseDisabled:  #F4F6F7;
+  --background-stocks:           #7E4DFF;
+  --background-stocksLight:      #5112C5;
+  --background-money:            #D920C6;
+  --background-moneyLight:       #931581;
+  --background-brand:            #03302E;
+  --background-brandDark:        #D1FCF2;
+  --background-negative:         #450A0A;
+  --background-positive:         #012D21;
+  --background-warning:          #431905;
+  --background-neutral:          #363C43;
+  --background-overlay:          rgba(0, 0, 0, 0.80);
+  --background-hover:            #363C43;
+  --background-pressed:          #3C444E;
+  --background-selected:         #4311A1;
+  --background-focus:            #5112C5;
+  --background-info:             #4311A1;
+  --background-skeletons:        #363C43;
+
+  /* Content */
+  --content-primary:          #FFFFFF;
+  --content-secondary:        #A3B2BD;
+  --content-tertiary:         #768B9A;
+  --content-placeholder:      #5A6E80;
+  --content-inversePrimary:   #000000;
+  --content-inverseSecondary: #4E5D6C;
+  --content-stocks:           #9C80FF;
+  --content-money:            #FE74F4;
+  --content-brand:            #5CECD2;
+  --content-disabled:         #363C43;
+  --content-inverseDisabled:  #A3B2BD;
+  --content-negative:         #EF4444;
+  --content-positive:         #2FD891;
+  --content-warning:          #F6BC2F;
+  --content-link:             #E2E7EB;
+  --content-linkHover:        #C9D2D8;
+  --content-info:             #BDAEFF;
+
+  /* Border */
+  --border-primary:     #363C43;
+  --border-secondary:   #3C444E;
+  --border-tertiary:    #181A1C;
+  --border-strong:      #5A6E80;
+  --border-hover:       #434E5B;
+  --border-focus:       #FFFFFF;
+  --border-selected:    #F0FDFA;
+  --border-brandMoney:  #D920C6;
+  --border-brandStocks: #691FFF;
+  --border-error:       #F87171;
+  --border-positive:    #2FD891;
+  --border-warning:     #F6BC2F;
+  --border-info:        #BDAEFF;
+  --border-inverse:     #000000;
+  --border-disabled:    #363C43;
+}
+
+/* ---------------------------------------------------------------------------
+   OS dark mode preference (when no explicit data-theme is set)
+   --------------------------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    /* Background */
+    --background-primary:          #000000;
+    --background-secondary:        #181A1C;
+    --background-tertiary:         #363C43;
+    --background-disabled:         #181A1C;
+    --background-inversePrimary:   #FFFFFF;
+    --background-inverseSecondary: #F4F6F7;
+    --background-inverseDisabled:  #F4F6F7;
+    --background-stocks:           #7E4DFF;
+    --background-stocksLight:      #5112C5;
+    --background-money:            #D920C6;
+    --background-moneyLight:       #931581;
+    --background-brand:            #03302E;
+    --background-brandDark:        #D1FCF2;
+    --background-negative:         #450A0A;
+    --background-positive:         #012D21;
+    --background-warning:          #431905;
+    --background-neutral:          #363C43;
+    --background-overlay:          rgba(0, 0, 0, 0.80);
+    --background-hover:            #363C43;
+    --background-pressed:          #3C444E;
+    --background-selected:         #4311A1;
+    --background-focus:            #5112C5;
+    --background-info:             #4311A1;
+    --background-skeletons:        #363C43;
+
+    /* Content */
+    --content-primary:          #FFFFFF;
+    --content-secondary:        #A3B2BD;
+    --content-tertiary:         #768B9A;
+    --content-placeholder:      #5A6E80;
+    --content-inversePrimary:   #000000;
+    --content-inverseSecondary: #4E5D6C;
+    --content-stocks:           #9C80FF;
+    --content-money:            #FE74F4;
+    --content-brand:            #5CECD2;
+    --content-disabled:         #363C43;
+    --content-inverseDisabled:  #A3B2BD;
+    --content-negative:         #EF4444;
+    --content-positive:         #2FD891;
+    --content-warning:          #F6BC2F;
+    --content-link:             #E2E7EB;
+    --content-linkHover:        #C9D2D8;
+    --content-info:             #BDAEFF;
+
+    /* Border */
+    --border-primary:     #363C43;
+    --border-secondary:   #3C444E;
+    --border-tertiary:    #181A1C;
+    --border-strong:      #5A6E80;
+    --border-hover:       #434E5B;
+    --border-focus:       #FFFFFF;
+    --border-selected:    #F0FDFA;
+    --border-brandMoney:  #D920C6;
+    --border-brandStocks: #691FFF;
+    --border-error:       #F87171;
+    --border-positive:    #2FD891;
+    --border-warning:     #F6BC2F;
+    --border-info:        #BDAEFF;
+    --border-inverse:     #000000;
+    --border-disabled:    #363C43;
+  }
+}
