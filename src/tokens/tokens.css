@@ -214,6 +214,65 @@
 }
 
 /* ---------------------------------------------------------------------------
+   Semantic: Button component tokens
+   --------------------------------------------------------------------------- */
+:root {
+  /* Primary — always light background, designed for dark surfaces */
+  --btn-primary-bg:           #FFFFFF;
+  --btn-primary-bg-hover:     #E2E7EB;
+  --btn-primary-bg-pressed:   #C9D2D8;
+  --btn-primary-text:         #000000;
+
+  /* Secondary — always dark background, high contrast on any surface */
+  --btn-secondary-bg:         #181A1C;
+  --btn-secondary-bg-hover:   #363C43;
+  --btn-secondary-bg-pressed: #3C444E;
+  --btn-secondary-text:       #FFFFFF;
+
+  /* Terciary — dark gray, subtle */
+  --btn-terciary-bg:          #363C43;
+  --btn-terciary-bg-hover:    #3C444E;
+  --btn-terciary-bg-pressed:  #434E5B;
+  --btn-terciary-text:        #FFFFFF;
+
+  /* Outlined — transparent, adaptive text/border */
+  --btn-outlined-bg:            transparent;
+  --btn-outlined-bg-hover:      rgba(0, 0, 0, 0.05);
+  --btn-outlined-bg-pressed:    rgba(0, 0, 0, 0.10);
+  --btn-outlined-border:        var(--border-strong);
+  --btn-outlined-text:          var(--content-primary);
+
+  /* OutlinedStocks — transparent, stocks brand colors */
+  --btn-outlined-stocks-bg:         transparent;
+  --btn-outlined-stocks-bg-hover:   rgba(105, 31, 255, 0.08);
+  --btn-outlined-stocks-bg-pressed: rgba(105, 31, 255, 0.12);
+  --btn-outlined-stocks-border:     var(--border-brandStocks);
+  --btn-outlined-stocks-text:       var(--content-stocks);
+
+  /* OutlinedBrand — transparent, brand (Scandal) colors */
+  --btn-outlined-brand-bg:         transparent;
+  --btn-outlined-brand-bg-hover:   rgba(14, 119, 109, 0.08);
+  --btn-outlined-brand-bg-pressed: rgba(14, 119, 109, 0.12);
+  --btn-outlined-brand-border:     var(--border-selected);
+  --btn-outlined-brand-text:       var(--content-brand);
+
+  /* Disabled (shared) */
+  --btn-disabled-text:   var(--content-disabled);
+  --btn-disabled-border: var(--border-disabled);
+}
+
+[data-theme="dark"] {
+  --btn-outlined-bg-hover:      rgba(255, 255, 255, 0.06);
+  --btn-outlined-bg-pressed:    rgba(255, 255, 255, 0.10);
+
+  --btn-outlined-stocks-bg-hover:   rgba(156, 128, 255, 0.10);
+  --btn-outlined-stocks-bg-pressed: rgba(156, 128, 255, 0.16);
+
+  --btn-outlined-brand-bg-hover:   rgba(92, 236, 210, 0.08);
+  --btn-outlined-brand-bg-pressed: rgba(92, 236, 210, 0.14);
+}
+
+/* ---------------------------------------------------------------------------
    OS dark mode preference (when no explicit data-theme is set)
    --------------------------------------------------------------------------- */
 @media (prefers-color-scheme: dark) {
@@ -279,5 +338,14 @@
     --border-info:        #BDAEFF;
     --border-inverse:     #000000;
     --border-disabled:    #363C43;
+
+    --btn-outlined-bg-hover:      rgba(255, 255, 255, 0.06);
+    --btn-outlined-bg-pressed:    rgba(255, 255, 255, 0.10);
+
+    --btn-outlined-stocks-bg-hover:   rgba(156, 128, 255, 0.10);
+    --btn-outlined-stocks-bg-pressed: rgba(156, 128, 255, 0.16);
+
+    --btn-outlined-brand-bg-hover:   rgba(92, 236, 210, 0.08);
+    --btn-outlined-brand-bg-pressed: rgba(92, 236, 210, 0.14);
   }
 }
